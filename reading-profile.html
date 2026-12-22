@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create my reading profile | Nova Books</title>
+<meta name="description" content="A sample Nova Books reading profile for children. Nothing is saved.">
+<meta name="theme-color" content="#25215f">
+<!-- Preview only: remove this line when the page goes live. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="./src/favicon.png">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="./index.html"><img src="./src/mascot.webp" alt="" width="52" height="52">Nova Books</a>
+    <a class="back" href="./pupil-profile.html">Back to home</a>
+  </div>
+</header>
+<main id="main" class="teach">
+  <div class="wrap">
+    <h1>Create my reading profile</h1>
+    <p class="note">Tap the things that sound like you. Nothing is saved or sent.</p>
+    <form id="rp-form">
+      <fieldset>
+        <legend>What do you like to read?</legend>
+        <label><input type="checkbox" name="like" value="Adventure"><span>Adventure</span></label>
+        <label><input type="checkbox" name="like" value="Funny stories"><span>Funny stories</span></label>
+        <label><input type="checkbox" name="like" value="Animals"><span>Animals</span></label>
+        <label><input type="checkbox" name="like" value="Mystery"><span>Mystery</span></label>
+        <label><input type="checkbox" name="like" value="Comics"><span>Comics</span></label>
+        <label><input type="checkbox" name="like" value="Facts"><span>Facts</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Where do you love to read?</legend>
+        <label><input type="radio" name="place" value="In bed"><span>In bed</span></label>
+        <label><input type="radio" name="place" value="On the sofa"><span>On the sofa</span></label>
+        <label><input type="radio" name="place" value="At school"><span>At school</span></label>
+        <label><input type="radio" name="place" value="Outside"><span>Outside</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>How do you feel about reading?</legend>
+        <label><input type="radio" name="feel" value="I love it"><span>I love it</span></label>
+        <label><input type="radio" name="feel" value="I like it sometimes"><span>I like it sometimes</span></label>
+        <label><input type="radio" name="feel" value="I’m still finding my books"><span>I’m still finding my books</span></label>
+      </fieldset>
+      <p class="go"><button class="btn" type="submit">Show my reading profile</button></p>
+      <output id="rp-result" aria-live="polite"></output>
+    </form>
+  </div>
+</main>
+<!-- footer -->
+<script type="module" src="./src/reading.js"></script>
+</body>
+</html>
