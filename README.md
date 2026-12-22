@@ -24,6 +24,7 @@ npm run dev
 | --- | --- |
 | `index.html` | All page copy and illustrations |
 | `privacy.html`, `terms.html`, `safeguarding.html`, `cookies.html`, `data-security.html`, `accessibility.html` | Compliance pages. `privacy.html` holds the supplied privacy notice v2.0 ; `data-security.html` summarises the DPA v1.0; `terms.html` and `cookies.html` hold the supplied terms v2.0 and cookie notice v1.0; `safeguarding.html` and `accessibility.html` are drafts with gaps |
+| `privacy-first.html` | Letter from Benazir, with links to all the documents |
 | `src/footer.html` | Footer shared by every page, including company details |
 | `src/style.css` | Styles; brand colours are the variables at the top |
 | `src/main.js` | Menu, reading week, role tabs, price estimate, form |
