@@ -229,9 +229,9 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 @keyframes roll{from{opacity:0;transform:translateX(-100vw) rotate(-360deg)}20%{opacity:1}to{opacity:1;transform:none}}
 #supporters h2{font-size:clamp(28px,3vw,38px)}
 #supporters ul{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:22px;padding:0;list-style:none}
-#supporters li{display:grid;place-items:center;width:220px;height:100px;padding:12px}
-#supporters img{width:auto;height:auto;max-width:100%;max-height:76px}
-@media(max-width:560px){#supporters ul{gap:10px}#supporters li{width:calc(50% - 5px);height:84px}}
+#supporters li{display:grid;place-items:center;width:170px;height:170px;padding:16px;border:3px solid var(--line);border-radius:50%}
+#supporters img{width:auto;height:auto;max-width:100%;max-height:72px}
+@media(max-width:560px){#supporters ul{gap:10px}#supporters li{width:136px;height:136px;padding:12px}}
 
 /* Get started */
 #contact{padding-block:48px}
