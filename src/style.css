@@ -267,6 +267,26 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .ring{display:grid;place-items:center;width:min(150px,100%);aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,#fff 74%,transparent 75% 100%),conic-gradient(var(--c) calc(var(--p)*1%),var(--lilac) 0)}
 .ring b{font-size:clamp(20px,4vw,34px);font-weight:900}
 
+.teach .box{position:relative}
+.teach .box h2 a{color:inherit;text-underline-offset:5px;text-decoration-color:var(--cyan)}
+.teach .box h2 a::after{content:"";position:absolute;inset:0;border-radius:26px}
+.teach .box:has(h2 a):hover{box-shadow:0 0 0 4px var(--cyan)}
+.teach .box .open{margin-top:18px;font-weight:800;color:var(--magenta)}
+.teach .note a{display:inline-block;margin-top:14px;color:#fff;font-weight:700}
+.pupils{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;max-width:860px;margin:28px auto 0}
+.pupils details{border-radius:16px;background:#fff;color:var(--ink)}
+.pupils details[open]{grid-column:1/-1;padding-bottom:12px}
+.pupils summary{display:grid;place-items:center;min-height:58px;padding:10px;font-weight:800;font-size:17px;cursor:pointer;list-style:none;border-radius:16px}
+.pupils summary::-webkit-details-marker{display:none}
+.pupils summary:hover{background:var(--lilac)}
+.pupils table{width:calc(100% - 24px);margin:0 12px;border-collapse:collapse;font-size:15px}
+.pupils caption{padding:6px 0 10px;font-size:14px;color:var(--soft)}
+.pupils th,.pupils td{padding:10px 4px;border-top:1px solid var(--line)}
+.pupils th[scope=row]{text-align:left;font-weight:700}
+.pupils td span{display:inline-block;padding:4px 10px;border-radius:999px}
+.pupils .a0{background:#ffe3f3}.pupils .a1{background:#ffedb8}.pupils .a2{background:#c9f7ea}
+@media(max-width:480px){.pupils{grid-template-columns:repeat(2,minmax(0,1fr))}.pupils table{width:calc(100% - 12px);margin:0 6px;font-size:12px}.pupils td span{padding:3px 4px;font-size:11px}}
+
 /* Supporters */
 #supporters{padding-block:40px;text-align:center;overflow:hidden}
 /* Logos roll in from the left when scrolled to (classes added in src/main.js) */
