@@ -233,8 +233,10 @@ footer{background:#3f1466;color:#e8dcf5;font-size:16px}
 .foot nav a{padding-block:8px;line-height:1.4;color:inherit;text-underline-offset:4px;text-decoration-color:#ffffff60}
 .foot nav a:hover{color:#fff;text-decoration-color:var(--cyan)}
 .foot .gap{margin-top:6px;font-size:14px}
-.foot .company{grid-column:1/-1;margin:0;padding-top:22px;border-top:1px solid #ffffff30}
-.company .gap{display:inline-block;margin:0 0 0 6px}
+.foot .company{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px 72px;padding-top:24px;border-top:1px solid #ffffff30}
+.company address{font-style:normal;font-size:15px;line-height:1.6}
+.company b{color:#fff;font-weight:900}
+.company p{margin:0;line-height:1.6}
 footer :focus-visible{outline-color:var(--star)}
 
 @media(max-width:1120px){
@@ -270,7 +272,6 @@ footer :focus-visible{outline-color:var(--star)}
 @media(max-width:560px){
   .docs,.foot{grid-template-columns:minmax(0,1fr)}
   .foot{gap:26px}
-  .company .gap{margin:8px 0 0}
   body{font-size:16px}
   .actions .btn{flex:1 1 100%}
   .spots li{grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start}
