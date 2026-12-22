@@ -252,6 +252,8 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 @media(max-width:800px){.dash-grid{grid-template-columns:1fr 1.4fr}.board,.recent{grid-column:1/-1;grid-row:auto}}
 @media(max-width:480px){.dash-grid{grid-template-columns:minmax(0,1fr)}}
 
+#dashboard .next{margin-top:22px;text-align:center}
+
 /* Supporters */
 #supporters{padding-block:40px;text-align:center;overflow:hidden}
 /* Logos roll in from the left when scrolled to (classes added in src/main.js) */

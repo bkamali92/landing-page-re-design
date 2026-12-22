@@ -26,6 +26,7 @@ npm run dev
 | `privacy.html`, `terms.html`, `safeguarding.html`, `cookies.html`, `data-security.html`, `accessibility.html` | Compliance pages. `privacy.html` holds the supplied privacy notice v2.0 ; `data-security.html` summarises the DPA v1.0; `terms.html` and `cookies.html` hold the supplied terms v2.0 and cookie notice v1.0; `safeguarding.html` and `accessibility.html` are drafts with gaps |
 | `#dashboard` in `index.html` | Sample pupil dashboard with made-up data |
 | `#supporters` in `index.html` | Supporter logos (`src/logo-*.webp`) |
+| `new-feature.html` | Placeholder page for the next feature |
 | `demo.html`, `src/demo.js` | Demo and pilot enquiry page |
 | `privacy-first.html` | Letter from Benazir, with links to all the documents |
 | `src/footer.html` | Footer shared by every page, including company details |
