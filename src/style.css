@@ -221,7 +221,12 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .letter .sign b{font-family:'Dancing Script',cursive;font-size:46px;font-weight:700;color:var(--magenta)}
 
 /* Supporters */
-#supporters{padding-block:40px;text-align:center}
+#supporters{padding-block:40px;text-align:center;overflow:hidden}
+/* Logos roll in from the left when scrolled to (classes added in src/main.js) */
+#supporters.wait li{opacity:0}
+#supporters.wait.go li{animation:roll 2.4s cubic-bezier(.2,.7,.3,1) forwards}
+#supporters li:nth-child(1){animation-delay:1.05s!important}#supporters li:nth-child(2){animation-delay:.7s!important}#supporters li:nth-child(3){animation-delay:.35s!important}
+@keyframes roll{from{opacity:0;transform:translateX(-100vw) rotate(-360deg)}20%{opacity:1}to{opacity:1;transform:none}}
 #supporters h2{font-size:clamp(28px,3vw,38px)}
 #supporters ul{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:22px;padding:0;list-style:none}
 #supporters li{display:grid;place-items:center;width:220px;height:100px;padding:12px}

@@ -113,3 +113,14 @@ const drawPrice = () => {
 };
 pupils.addEventListener('input', drawPrice);
 drawPrice();
+
+/* Supporter logos roll in once; they stay still if reduced motion is preferred */
+const supporters = $('supporters');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  supporters.classList.add('wait');
+  new IntersectionObserver(([entry], observer) => {
+    if (!entry.isIntersecting) return;
+    supporters.classList.add('go');
+    observer.disconnect();
+  }, { threshold: 0.6 }).observe(supporters);
+}
