@@ -285,7 +285,16 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .pupils th[scope=row]{text-align:left;font-weight:700}
 .pupils td span{display:inline-block;padding:4px 10px;border-radius:999px}
 .pupils .a0{background:#ffe3f3}.pupils .a1{background:#ffedb8}.pupils .a2{background:#c9f7ea}
-@media(max-width:480px){.pupils{grid-template-columns:repeat(2,minmax(0,1fr))}.pupils table{width:calc(100% - 12px);margin:0 6px;font-size:12px}.pupils td span{padding:3px 4px;font-size:11px}}
+.pupils details.reviews{margin:14px 12px 0;padding:0;background:none}
+.pupils .reviews summary{width:max-content;max-width:100%;min-height:46px;margin-inline:auto;padding:10px 24px;border-radius:14px;background:var(--indigo);color:#fff;font-size:16px}
+.pupils .reviews summary:hover{background:var(--purple)}
+.pupils .reviews ul{display:grid;gap:12px;margin-top:14px;padding:0;list-style:none;text-align:left}
+.pupils .reviews li{padding:18px 20px;border-radius:16px;background:linear-gradient(120deg,var(--indigo),var(--purple));color:#fff}
+.pupils .reviews h3{font-size:19px;font-weight:900}
+.pupils .reviews .meta{font-size:13px;color:#e6d9ff}
+.pupils .reviews .score{margin-top:8px;font-size:18px;font-weight:900;color:var(--star)}
+.pupils .reviews .quote{font-style:italic}
+@media(max-width:480px){.pupils details.reviews{margin-inline:8px}.pupils{grid-template-columns:repeat(2,minmax(0,1fr))}.pupils table{width:calc(100% - 12px);margin:0 6px;font-size:12px}.pupils td span{padding:3px 4px;font-size:11px}}
 
 /* Supporters */
 #supporters{padding-block:40px;text-align:center;overflow:hidden}
