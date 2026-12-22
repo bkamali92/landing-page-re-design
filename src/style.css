@@ -116,7 +116,6 @@ img,svg{max-width:100%;display:block}
 .columns{flex:1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(6px,1vw,14px);text-align:center}
 .columns div{display:flex;flex-direction:column;justify-content:flex-end;height:270px}
 .columns i{flex:0 1 auto;border-radius:10px 10px 4px 4px;background:var(--cyan);margin-block:4px 8px}
-.columns div:nth-child(n+6) i{background:var(--star)}
 .rows{flex:1;display:grid;align-content:space-evenly;gap:18px}
 .rows>div{display:grid;grid-template-columns:62px minmax(0,1fr) 34px;gap:14px;align-items:center;font-weight:700}
 .rows b{font-size:21px;font-weight:900}

@@ -72,9 +72,9 @@ $('days').addEventListener('click', (e) => {
 drawWeek();
 
 /* Example charts (made-up figures, labelled as such on the page) */
-const CLASS = [['Mon', 19], ['Tue', 21], ['Wed', 18], ['Thu', 23], ['Fri', 17], ['Sat', 20], ['Sun', 24]];
+const CLASS = [['Sep', 22], ['Oct', 25], ['Nov', 24], ['Dec', 21], ['Jan', 26], ['Feb', 23], ['Mar', 27]];
 $('class-chart').innerHTML = CLASS.map(
-  ([day, n]) => `<div><b>${n}</b><i style="height:${(n / 30) * 100}%"></i><span>${day}</span></div>`
+  ([month, n]) => `<div><b>${n}</b><i style="height:${(n / 30) * 100}%"></i><span>${month}</span></div>`
 ).join('');
 const YEARS = [['Year 3', 3.8], ['Year 4', 4.4], ['Year 5', 4.1], ['Year 6', 3.5]];
 $('year-chart').innerHTML = YEARS.map(
