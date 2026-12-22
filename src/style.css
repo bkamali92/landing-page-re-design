@@ -211,16 +211,10 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 #trust a{color:var(--ink);text-underline-offset:5px;text-decoration-color:var(--cyan);text-decoration-thickness:3px}
 #trust a:hover{color:var(--magenta)}
 #trust p{margin-top:8px;font-weight:700}
-.docs{display:flex;flex-wrap:wrap;gap:2px 24px}
-.doc ul.docs{padding:0;list-style:none}
-.docs a{display:inline-block;padding-block:6px;font-size:15px;font-weight:700;text-underline-offset:4px;text-decoration-color:var(--cyan);text-decoration-thickness:2px}
 .letter{text-align:center}
-.doc.letter{max-width:700px}
-.letter .docs{justify-content:center}
 .letter strong{font-weight:900}
 .letter .sign{margin-top:22px}
 .letter .sign b{font-family:'Dancing Script',cursive;font-size:46px;font-weight:700;color:var(--magenta)}
-.letter h2{padding-top:26px;border-top:2px solid var(--line)}
 
 /* Get started */
 #contact{padding-block:48px}
@@ -230,6 +224,35 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 #contact p a:hover{color:#fff}
 .contact h1{font-size:clamp(36px,4.4vw,56px);font-weight:900;line-height:1.05}
 .contact h1+p{margin-top:24px}
+
+/* Document bubbles around the letter */
+.doc.letter{max-width:700px}
+.doc ul.bubbles{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:40px;padding:0;list-style:none}
+.bubbles a{display:grid;place-items:center;width:140px;height:140px;padding:14px;border-radius:50%;background:var(--cyan);color:var(--ink);font-size:16px;font-weight:800;line-height:1.25;text-align:center;text-decoration:none}
+.bubbles li:nth-child(2) a{background:var(--teal)}
+.bubbles li:nth-child(3) a{background:var(--star)}
+.bubbles li:nth-child(4) a{background:#f7a6da}
+.bubbles li:nth-child(5) a{background:#d9c4ff}
+.bubbles li:nth-child(6) a{background:var(--lilac)}
+.bubbles a:hover{background:var(--indigo);color:#fff;text-decoration:underline}
+@media(prefers-reduced-motion:no-preference){
+  .bubbles li{animation:float 6s ease-in-out infinite}
+  .bubbles li:nth-child(2n){animation-duration:7.5s}.bubbles li:nth-child(3n){animation-duration:5s}
+  .bubbles li:hover,.bubbles li:focus-within{animation-play-state:paused}
+}
+@media(max-width:420px){.doc ul.bubbles{gap:10px}.bubbles a{width:128px;height:128px;font-size:15px}}
+@media(min-width:1100px){
+  .doc.letter{position:relative;max-width:1180px}
+  .letter>p,.letter>h1{max-width:660px;margin-inline:auto}
+  .doc ul.bubbles{display:block;margin:0}
+  .bubbles li{position:absolute;left:24px;top:90px}
+  .bubbles li:nth-child(2){left:auto;right:36px;top:150px}
+  .bubbles li:nth-child(3){left:76px;top:340px}
+  .bubbles li:nth-child(4){left:auto;right:84px;top:400px}
+  .bubbles li:nth-child(5){left:30px;top:590px}
+  .bubbles li:nth-child(6){left:auto;right:30px;top:650px}
+  .bubbles a{width:160px;height:160px;font-size:17px}
+}
 
 /* Document pages */
 .contact a{color:inherit;overflow-wrap:anywhere}
