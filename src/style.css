@@ -1,5 +1,7 @@
 @font-face{font-family:Nunito;src:url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2');font-weight:200 1000;font-display:swap}
 
+@font-face{font-family:Literata;src:url('@fontsource-variable/literata/files/literata-latin-wght-normal.woff2') format('woff2');font-weight:200 900;font-display:swap}
+
 /* Brand colours, taken from the existing Nova Books site */
 :root{
   color-scheme:light;
@@ -212,6 +214,11 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .docs{display:flex;flex-wrap:wrap;gap:2px 24px}
 .doc ul.docs{padding:0;list-style:none}
 .docs a{display:inline-block;padding-block:6px;font-size:15px;font-weight:700;text-underline-offset:4px;text-decoration-color:var(--cyan);text-decoration-thickness:2px}
+.letter{font-family:Literata,Georgia,serif;text-align:center}
+.letter h1,.letter h2,.letter .docs{font-family:Nunito,ui-rounded,system-ui,sans-serif}
+.doc.letter{max-width:700px}
+.letter .docs{justify-content:center}
+.letter strong{font-weight:800}
 .letter .sign{margin-top:22px}
 .letter .sign b{font-size:28px;font-weight:900}
 .letter h2{padding-top:26px;border-top:2px solid var(--line)}
