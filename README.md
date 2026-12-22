@@ -23,7 +23,7 @@ npm run dev
 | File | Contents |
 | --- | --- |
 | `index.html` | All page copy and illustrations |
-| `privacy.html`, `terms.html`, `safeguarding.html`, `cookies.html`, `data-security.html`, `accessibility.html` | Compliance pages. `privacy.html` holds the supplied privacy notice v2.0 (marked draft for review); the others are drafts with gaps |
+| `privacy.html`, `terms.html`, `safeguarding.html`, `cookies.html`, `data-security.html`, `accessibility.html` | Compliance pages. `privacy.html` holds the supplied privacy notice v2.0 ; the others are drafts with gaps |
 | `src/footer.html` | Footer shared by every page, including company details |
 | `src/style.css` | Styles; brand colours are the variables at the top |
 | `src/main.js` | Menu, reading week, role tabs, price estimate, form |
