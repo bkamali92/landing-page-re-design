@@ -127,20 +127,22 @@ img,svg{max-width:100%;display:block}
 .facts dd{font-size:21px;font-weight:900;line-height:1.2}
 
 /* Results: bubbles around the number */
+#proof{padding-block:44px}
 .results{text-align:center}
-.orbit{position:relative;height:670px;margin-top:28px}
-.big{position:absolute;left:50%;top:70px;width:420px;transform:translateX(-50%);font-size:23px;font-weight:700;line-height:1.35}
-.big strong{display:block;font-size:clamp(130px,14vw,190px);font-weight:1000;line-height:1;letter-spacing:-.05em;color:var(--star)}
-.orbit li{position:absolute;display:flex;flex-direction:column;justify-content:center;width:310px;height:310px;padding:34px;border-radius:50%;background:var(--cyan);color:var(--ink)}
-.orbit li:nth-child(1){left:0;top:40px}
-.orbit li:nth-child(2){right:0;top:40px;background:var(--teal)}
-.orbit li:nth-child(3){left:calc(50% - 155px);bottom:0;background:#fff}
-.orbit li::after{content:"";position:absolute;width:52px;height:52px;border-radius:50%;background:inherit}
-.orbit li:nth-child(1)::after{right:-22px;bottom:-14px}
-.orbit li:nth-child(2)::after{left:-22px;bottom:-14px}
-.orbit li:nth-child(3)::after{right:-26px;top:36px}
-.orbit h3{font-size:22px;font-weight:900;line-height:1.15}
-.orbit li p{margin-top:8px;font-size:16px;line-height:1.4}
+.results h2{font-size:clamp(28px,3vw,38px)}
+.orbit{position:relative;max-width:820px;height:384px;margin:8px auto 0}
+.big{max-width:270px;margin-inline:auto;font-size:19px;font-weight:700;line-height:1.35}
+.big strong{display:block;font-size:clamp(96px,10vw,128px);font-weight:1000;line-height:1.05;letter-spacing:-.05em;color:var(--star)}
+.orbit li{position:absolute;display:flex;flex-direction:column;justify-content:center;width:196px;aspect-ratio:1;padding:18px;border-radius:50%;background:var(--cyan);color:var(--ink)}
+.orbit li:nth-child(1){left:0;top:44px}
+.orbit li:nth-child(2){right:0;top:44px;background:var(--teal)}
+.orbit li:nth-child(3){left:calc(50% - 90px);bottom:0;width:180px;background:#fff}
+.orbit li::after{content:"";position:absolute;width:30px;height:30px;border-radius:50%;background:inherit;bottom:-6px}
+.orbit li:nth-child(1)::after{right:-4px}
+.orbit li:nth-child(2)::after{left:-4px}
+.orbit li:nth-child(3)::after{right:-20px;bottom:24px}
+.orbit h3{font-size:18px;font-weight:900;line-height:1.15}
+.orbit li p{margin-top:5px;font-size:15px;line-height:1.3}
 @media(prefers-reduced-motion:no-preference){
   .orbit li{animation:float 7s ease-in-out infinite}
   .orbit li:nth-child(2){animation-duration:8.5s}.orbit li:nth-child(3){animation-duration:6s}
@@ -211,13 +213,6 @@ footer p{max-width:34em;font-size:15px}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
   .steps li:nth-child(2)::after{display:none}
 }
-@media(max-width:1120px){
-  .orbit{height:auto}
-  .big{position:static;width:auto;max-width:420px;margin-inline:auto;transform:none}
-  .orbit ul{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:36px}
-  .orbit li,.orbit li:nth-child(n){position:relative;inset:auto}
-  .orbit li:nth-child(2)::after{left:auto;right:-14px}
-}
 @media(max-width:800px){
   .hero-grid,.split,.panel{grid-template-columns:minmax(0,1fr)}
   .hero-grid{padding-block:44px 36px;gap:28px}
@@ -227,14 +222,15 @@ footer p{max-width:34em;font-size:15px}
   .ticks.cols{grid-template-columns:minmax(0,1fr)}
   .screen{min-height:360px}
 }
-@media(max-width:680px){
-  .orbit ul{flex-direction:column;max-width:360px;margin-inline:auto;gap:0}
-  .orbit li{width:280px;height:280px;padding:26px}
-  .orbit li:nth-child(2){align-self:flex-end}
-  .orbit li:nth-child(2)::after{left:-8px;right:auto}
-  .orbit li:nth-child(3){align-self:flex-start}
-  .orbit li:nth-child(1)::after,.orbit li:nth-child(3)::after{right:-8px}
+@media(max-width:800px){
+  .orbit{height:auto}
+  .orbit ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 14px;margin-top:16px}
+  .orbit li:nth-child(n){position:relative;inset:auto;width:min(172px,47%);padding:10px}
+  .orbit li::after{display:none}
+  .orbit h3{font-size:16px}.orbit li p{font-size:14px;line-height:1.25}
+  .orbit li:nth-child(3){width:min(180px,56%)}
 }
+@media(max-width:350px){.orbit h3{font-size:14px}.orbit li p{font-size:13px;margin-top:3px}}
 @media(max-width:560px){
   body{font-size:16px}
   .actions .btn{flex:1 1 100%}
