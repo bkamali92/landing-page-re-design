@@ -1,19 +1,26 @@
 // All behaviour is local to the page: nothing is stored or sent.
-const form = document.getElementById('rp-form');
-const result = document.getElementById('rp-result');
+const quiz = document.getElementById('rp');
+const steps = [...quiz.querySelectorAll('.step')];
+const picked = {};
 
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const picked = new FormData(form);
-  const likes = picked.getAll('like');
-  const place = picked.get('place');
-  const feel = picked.get('feel');
-  if (!likes.length || !place || !feel) {
-    result.textContent = 'Pick at least one answer for each question.';
-    return;
+const show = (name) => {
+  steps.forEach((s) => { s.hidden = s.dataset.step !== name; });
+  const heading = steps.find((s) => !s.hidden).querySelector('h1');
+  scrollTo({ top: 0, behavior: 'instant' });
+  heading.focus({ preventScroll: true });
+};
+
+quiz.addEventListener('click', (e) => {
+  const button = e.target.closest('button');
+  if (!button) return;
+  if (button.dataset.go) return show(button.dataset.go);
+  const step = button.closest('.step').dataset.step;
+  picked[step] = button;
+  if (step === 'like') return show('place');
+  for (const key of ['like', 'place']) {
+    document.getElementById(`rp-${key}`).replaceChildren(picked[key].querySelector('svg').cloneNode(true));
   }
-  result.textContent = `I’m a reader! I like: ${likes.join(', ')}. My favourite reading spot: ${place.toLowerCase()}. About reading: ${feel}.`;
+  document.getElementById('rp-say').textContent =
+    `You like ${picked.like.dataset.say}, and you love to read ${picked.place.dataset.say}.`;
+  show('done');
 });
-
-/* Clear an old summary when an answer changes */
-form.addEventListener('change', () => { result.textContent = ''; });
