@@ -74,7 +74,7 @@ drawWeek();
 /* Example charts (made-up figures, labelled as such on the page) */
 const CLASS = [['Sep', 22], ['Oct', 25], ['Nov', 24], ['Dec', 21], ['Jan', 26], ['Feb', 23], ['Mar', 27]];
 $('class-chart').innerHTML = CLASS.map(
-  ([month, n]) => `<div><b>${n}</b><i style="height:${(n / 30) * 100}%"></i><span>${month}</span></div>`
+  ([month, n]) => `<div><b>${n}</b><i style="height:${n * 7}px"></i><span>${month}</span></div>`
 ).join('');
 const YEARS = [['Year 3', 3.8], ['Year 4', 4.4], ['Year 5', 4.1], ['Year 6', 3.5]];
 $('year-chart').innerHTML = YEARS.map(
