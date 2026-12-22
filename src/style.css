@@ -220,6 +220,38 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .letter .sign{margin-top:22px}
 .letter .sign b{font-family:'Dancing Script',cursive;font-size:46px;font-weight:700;color:var(--magenta)}
 
+/* Sample pupil dashboard */
+#dashboard figure{max-width:900px;margin:32px auto 0}
+#dashboard figcaption{margin-top:12px;font-size:14px;text-align:center;color:var(--soft)}
+.dash{padding:clamp(14px,3vw,32px);border-radius:28px;background:linear-gradient(120deg,var(--indigo),var(--purple) 65%,var(--magenta));color:#fff}
+.dash p,.dash h3,.dash ol{margin:0;padding:0}
+.dash i{font-style:normal}
+.dash-top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:20px}
+.dash-hello{flex:1 1 240px;font-size:clamp(28px,3.6vw,42px);font-weight:900;line-height:1.1;color:#d9c4ff}
+.dash-say{max-width:190px;padding:14px 20px;border-radius:50%/50%;background:#fff;color:var(--ink);font-size:15px;font-weight:700;text-align:center;line-height:1.3}
+.dash-top img{width:88px;height:auto}
+.dash-grid{display:grid;grid-template-columns:1fr 1.4fr 1.8fr;gap:14px}
+.dash-card{min-width:0;padding:18px;border:1px solid #ffffff40;border-radius:18px}
+.dash-card h3{margin-bottom:10px;font-size:17px;font-weight:800;text-align:center}
+.streak{background:#96601c;font-weight:700}
+.streak i{display:block;font-size:42px}
+.streak strong{display:block;font-size:30px;font-weight:900}
+.badges{background:#1d7551}
+.badges p{display:flex;justify-content:space-around;gap:10px;text-align:center;font-size:13px;font-weight:700}
+.badges i{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 6px;border-radius:14px;background:#ffffff24;font-size:30px;font-weight:900}
+.board{grid-column:3;grid-row:1/span 2;background:#14698a}
+.board>p{font-size:14px;font-weight:700;text-align:center}
+.board ol{margin-top:12px;list-style:none}
+.board li{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;margin-top:8px;padding:10px 12px;border-radius:12px;background:#ffffff1f;font-size:15px}
+.board b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--ink)}
+.board li:first-child b{background:var(--star)}
+.recent{grid-column:1/span 2;background:#8a368f;text-align:center}
+.recent strong{display:block;font-size:26px;font-weight:900}
+.recent p{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
+.recent p span{padding:8px 18px;border-radius:12px;background:#fff;color:var(--magenta);font-size:14px;font-weight:800}
+@media(max-width:800px){.dash-grid{grid-template-columns:1fr 1.4fr}.board,.recent{grid-column:1/-1;grid-row:auto}}
+@media(max-width:480px){.dash-grid{grid-template-columns:minmax(0,1fr)}}
+
 /* Supporters */
 #supporters{padding-block:40px;text-align:center;overflow:hidden}
 /* Logos roll in from the left when scrolled to (classes added in src/main.js) */
