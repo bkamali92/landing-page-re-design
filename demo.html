@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a demo | Nova Books</title>
+<meta name="description" content="Book a Nova Books demo or start a school pilot.">
+<meta name="theme-color" content="#25215f">
+<!-- Preview only: remove this line when the page goes live. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="./src/favicon.png">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="./index.html"><img src="./src/mascot.webp" alt="" width="52" height="52">Nova Books</a>
+    <a class="back" href="./index.html#contact">Back to home</a>
+  </div>
+</header>
+<main id="main" class="demo">
+<section class="band night contact" id="enquire">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap split">
+    <div>
+      <h1>Let’s get started</h1>
+      <p class="lead">We’re working with schools across the UK. If you’d like to find out how your school can get involved, we’d love to hear from you.</p>
+      <p>Share your details and we’ll be in touch within 24 hours. Prefer email? <a href="mailto:founder@nova-books.com">founder@nova-books.com</a></p>
+    </div>
+    <form id="enquiry" method="dialog">
+      <fieldset>
+        <legend>I’d like to</legend>
+        <label class="choice"><input type="radio" name="interest" id="i-demo" value="demo" checked><span>Book a demo</span></label>
+        <label class="choice"><input type="radio" name="interest" id="i-pilot" value="pilot"><span>Start a pilot</span></label>
+      </fieldset>
+      <label for="name">Name</label>
+      <input id="name" type="text" autocomplete="name" placeholder="Your name" required>
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" placeholder="your@school.co.uk" required>
+      <button class="btn pink wide" type="submit">Send enquiry</button>
+      <p class="fine" id="status" role="status">Design preview: this form is not connected and sends nothing.</p>
+    </form>
+  </div>
+</section>
+</main>
+<!-- footer -->
+<script type="module" src="./src/demo.js"></script>
+</body>
+</html>

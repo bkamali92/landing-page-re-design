@@ -113,15 +113,3 @@ const drawPrice = () => {
 };
 pupils.addEventListener('input', drawPrice);
 drawPrice();
-
-/* Calls to action preselect the matching enquiry type */
-document.querySelectorAll('[data-interest]').forEach((a) =>
-  a.addEventListener('click', () => ($(`i-${a.dataset.interest}`).checked = true))
-);
-
-/* Enquiry form: deliberately not connected. Wire this up when integrating. */
-$('enquiry').addEventListener('submit', (e) => {
-  e.preventDefault();
-  $('status').textContent = 'The form works, but nothing was sent. This is a design preview.';
-  $('status').classList.add('done');
-});

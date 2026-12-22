@@ -25,7 +25,7 @@
       <a href="#proof">Early results</a>
       <a href="#pricing">Pricing</a>
       <a class="login" href="https://nova-books.com/login" rel="noreferrer">Log in</a>
-      <a class="btn small" href="#contact" data-interest="demo">Book a demo</a>
+      <a class="btn small" href="./demo.html" data-interest="demo">Book a demo</a>
     </nav>
   </div>
 </header>
@@ -43,8 +43,8 @@
       <h1>Helping children <span class="cyan">choose to read</span></h1>
       <p class="lead">A digital reading platform that helps primary schools develop independent reading habits and build positive reading identities before children leave primary school.</p>
       <div class="actions">
-        <a class="btn" href="#contact" data-interest="demo">Book a demo</a>
-        <a class="btn ghost" href="#contact" data-interest="pilot">Start a pilot</a>
+        <a class="btn" href="./demo.html" data-interest="demo">Book a demo</a>
+        <a class="btn ghost" href="./demo.html?interest=pilot" data-interest="pilot">Start a pilot</a>
       </div>
       <p class="fine">Designed for KS2 classrooms. Free 30-day trial, no card required.</p>
     </div>
@@ -232,7 +232,7 @@
       <label for="pupils">How many pupils? <output id="pupil-count" for="pupils">180</output></label>
       <input type="range" id="pupils" min="10" max="600" step="10" value="180">
       <p class="total">Your school would pay <output id="total" for="pupils">£900</output> a year</p>
-      <a class="btn wide" href="#contact" data-interest="pilot">Start a pilot</a>
+      <a class="btn wide" href="./demo.html?interest=pilot" data-interest="pilot">Start a pilot</a>
       <p class="fine">Free 30-day trial. No card required.</p>
     </div>
   </div>
@@ -247,25 +247,9 @@
 
 <section class="band night contact" id="contact">
   <div class="stars" aria-hidden="true"></div>
-  <div class="wrap split">
-    <div>
-      <h2>Bring Nova to your school today</h2>
-      <p class="lead">We’re working with schools across the UK. If you’d like to find out how your school can get involved, we’d love to hear from you.</p>
-      <p>Share your details and we’ll be in touch within 24 hours. Prefer email? <a href="mailto:founder@nova-books.com">founder@nova-books.com</a></p>
-    </div>
-    <form id="enquiry" method="dialog">
-      <fieldset>
-        <legend>I’d like to</legend>
-        <label class="choice"><input type="radio" name="interest" id="i-demo" value="demo" checked><span>Book a demo</span></label>
-        <label class="choice"><input type="radio" name="interest" id="i-pilot" value="pilot"><span>Start a pilot</span></label>
-      </fieldset>
-      <label for="name">Name</label>
-      <input id="name" type="text" autocomplete="name" placeholder="Your name" required>
-      <label for="email">Email</label>
-      <input id="email" type="email" autocomplete="email" placeholder="your@school.co.uk" required>
-      <button class="btn pink wide" type="submit">Send enquiry</button>
-      <p class="fine" id="status" role="status">Design preview: this form is not connected and sends nothing.</p>
-    </form>
+  <div class="wrap centre">
+    <h2>Let’s get started</h2>
+    <p><a href="./demo.html" data-interest="demo">Book a demo</a></p>
   </div>
 </section>
 </main>

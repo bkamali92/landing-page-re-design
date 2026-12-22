@@ -24,14 +24,15 @@ npm run dev
 | --- | --- |
 | `index.html` | All page copy and illustrations |
 | `privacy.html`, `terms.html`, `safeguarding.html`, `cookies.html`, `data-security.html`, `accessibility.html` | Compliance pages. `privacy.html` holds the supplied privacy notice v2.0 ; `data-security.html` summarises the DPA v1.0; `terms.html` and `cookies.html` hold the supplied terms v2.0 and cookie notice v1.0; `safeguarding.html` and `accessibility.html` are drafts with gaps |
+| `demo.html`, `src/demo.js` | Demo and pilot enquiry page |
 | `privacy-first.html` | Letter from Benazir, with links to all the documents |
 | `src/footer.html` | Footer shared by every page, including company details |
 | `src/style.css` | Styles; brand colours are the variables at the top |
-| `src/main.js` | Menu, reading week, role tabs, price estimate, form |
+| `src/main.js` | Menu, reading week, role tabs, price estimate |
 
 ## Before going live
 
-- Connect the enquiry form (`#enquiry` in `src/main.js`) and replace the "Design preview" line beneath it. The content security policy in `vite.config.js` will need to allow wherever it sends to.
+- Connect the enquiry form (`#enquiry` in `src/demo.js`) and replace the "Design preview" line beneath it. The content security policy in `vite.config.js` will need to allow wherever it sends to.
 - Replace every dashed "to be added" gap (`class="gap"`) and the draft notice on the compliance pages with approved wording. Have them checked by someone qualified in UK data protection.
 - Confirm the company details and contact email in `src/footer.html`.
 - If analytics are added, update `cookies.html` and ask for consent.
