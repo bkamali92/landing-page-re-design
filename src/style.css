@@ -278,11 +278,9 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 
 footer{background:#3f1466;color:#e8dcf5;font-size:14px;line-height:1.45}
 .foot{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px 28px;padding-block:24px 16px}
-.foot .logo{font-size:17px;gap:8px}
-.foot .logo img{flex:none}
-@media(max-width:400px){.foot .logo{font-size:15px;gap:6px}.foot .logo img{width:26px;height:26px}}
-@media(max-width:350px){.foot .logo{font-size:13px;gap:4px}.foot .logo img{width:22px;height:22px}}
-.foot .mission{margin-top:8px;max-width:22em;font-size:14px;font-weight:800;color:#fff}
+.foot .logo{font-size:26px;gap:12px}
+.foot .logo img{flex:none;width:56px;height:56px}
+.foot .mission{margin-top:12px;max-width:18em;font-size:19px;line-height:1.4;font-weight:800;color:#fff}
 .foot .col{display:flex;flex-direction:column;gap:14px}
 .foot .col:nth-of-type(3){justify-self:end}
 @media(max-width:700px){.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}.foot .col:nth-of-type(3){justify-self:start}}
