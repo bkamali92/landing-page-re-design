@@ -23,7 +23,7 @@ npm run dev
 | File | Contents |
 | --- | --- |
 | `index.html` | All page copy and illustrations |
-| `privacy.html`, `terms.html`, `safeguarding.html`, `cookies.html`, `data-security.html`, `accessibility.html` | Compliance pages, currently drafts |
+| `privacy.html`, `terms.html`, `safeguarding.html`, `cookies.html`, `data-security.html`, `accessibility.html` | Compliance pages. `privacy.html` holds the supplied privacy notice v2.0 (marked draft for review); the others are drafts with gaps |
 | `src/footer.html` | Footer shared by every page, including company details |
 | `src/style.css` | Styles; brand colours are the variables at the top |
 | `src/main.js` | Menu, reading week, role tabs, price estimate, form |
@@ -32,7 +32,7 @@ npm run dev
 
 - Connect the enquiry form (`#enquiry` in `src/main.js`) and replace the "Design preview" line beneath it. The content security policy in `vite.config.js` will need to allow wherever it sends to.
 - Replace every dashed "to be added" gap (`class="gap"`) and the draft notice on the compliance pages with approved wording. Have them checked by someone qualified in UK data protection.
-- Add the support email, company number, place of registration and registered office in `src/footer.html`.
+- Confirm the company details and contact email in `src/footer.html`.
 - If analytics are added, update `cookies.html` and ask for consent.
 - Remove the `robots` noindex tag from every page.
 - The "Log in" link goes to `https://nova-books.com/login`; change it if that path moves.
