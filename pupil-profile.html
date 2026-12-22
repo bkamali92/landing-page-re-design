@@ -19,39 +19,43 @@
     <a class="back" href="./index.html#dashboard">Back to home</a>
   </div>
 </header>
-<main id="main" class="teach">
-  <div class="wrap">
-    <h1>Sam’s profile</h1>
-    <p class="note">Sample pupil profile. Sam and all of these details are made up.</p>
-    <ul class="stats">
-      <li><strong>Year 4</strong>Comet Class</li>
-      <li><strong>5 days</strong>Reading streak 🔥</li>
-      <li><strong>12</strong>Books read 📖</li>
-      <li><strong>120</strong>Points ⭐</li>
-      <li><strong>7</strong>Badges 🏆</li>
-      <li><strong class="title">The Moon Garden</strong>Reading now</li>
+<main id="main" class="app">
+  <div class="stars" aria-hidden="true"></div>
+  <p class="app-note">Sample pupil profile. Sam, the classes, books and numbers are made up.</p>
+  <div class="app-grid">
+    <ul class="side" aria-label="Sample menu">
+      <li class="brand">Nova Books</li>
+      <li>🏠 Home</li><li>📖 Books</li><li>★ Leaderboard</li><li>✪ Reviews</li><li>❓ My Quizzes</li>
     </ul>
-    <div class="pupils">
-    <details open>
-      <summary>Reading survey, reviews and ratings</summary>
-      <table>
-        <caption>Sam’s reading survey</caption>
-        <thead><tr><th scope="col">Question</th><th scope="col">Autumn</th><th scope="col">Spring</th><th scope="col">Summer</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">I enjoy reading</th><td><span class="a1">Sometimes</span></td><td><span class="a2">Often</span></td><td><span class="a2">Often</span></td></tr>
-          <tr><th scope="row">I see myself as a reader</th><td><span class="a0">Not yet</span></td><td><span class="a1">Sometimes</span></td><td><span class="a2">Often</span></td></tr>
-          <tr><th scope="row">I read at home</th><td><span class="a1">Sometimes</span></td><td><span class="a1">Sometimes</span></td><td><span class="a2">Often</span></td></tr>
-        </tbody>
-      </table>
-      <details class="reviews">
-        <summary>Reviews and ratings</summary>
-        <ul aria-label="Sam’s reviews and ratings">
-          <li><h3>The Clockwork Fox</h3><p class="meta">10 ⭐ earned · Completed 30/11/2026</p><p class="score">Rating: 10 out of 10</p><p class="quote">“I really loved this book!”</p></li>
-          <li><h3>Captain Pebble</h3><p class="meta">10 ⭐ earned · Completed 16/11/2026</p><p class="score">Rating: 8 out of 10</p><p class="quote">“It was funny.”</p></li>
-          <li><h3>The Paper Dragon</h3><p class="meta">10 ⭐ earned · Completed 02/11/2026</p><p class="score">Rating: 9 out of 10</p><p class="quote">“The ending surprised me.”</p></li>
-        </ul>
-      </details>
-    </details>
+    <div class="app-main">
+      <p class="who">Sam P. 👤</p>
+      <div class="hello">
+        <h1>Welcome Back, Sam</h1>
+        <p class="say">10 minutes of reading?<br>Deal? 🤝</p>
+        <img src="./src/mascot.webp" alt="" width="130" height="130">
+      </div>
+      <p class="key">📖 = Total Books Read <span>⭐ = Total Points</span></p>
+      <div class="cards">
+        <div class="card streak"><i>🔥</i><strong>0 days</strong>Reading streak</div>
+        <div class="card badges"><h2>Badges</h2><p><span><i>🏆</i>Top of Class</span><span><i>+6</i>See all</span></p></div>
+        <div class="card board">
+          <h2>Year 4 Leaderboard</h2>
+          <p>Number of books read in the last week</p>
+          <ol>
+            <li><b class="r1">1</b><span>Comet Class</span><span>86 📖</span></li>
+            <li><b class="r2">2</b><span>Orion Class</span><span>74 📖</span></li>
+            <li><b class="r3">3</b><span>Nebula Class</span><span>63 📖</span></li>
+            <li><b class="r4">4</b><span>Pulsar</span><span>0 📖</span></li>
+          </ol>
+        </div>
+        <div class="card recent"><h2>Recently Reading</h2><strong>The Moon Garden</strong><p><span>View Book</span><span>View All Books</span></p></div>
+      </div>
+      <h2 class="rev-title">Reviews</h2>
+      <p>Check out your completed reading adventures! 🚀</p>
+      <ul class="rev">
+        <li><h3>The Clockwork Fox</h3><p class="meta">10 ⭐ earned • Completed 16/11/2026</p><p class="score">Your rating: 10 out of 10</p><p class="quote">“I really loved this book.”</p></li>
+        <li><h3>Captain Pebble</h3><p class="meta">10 ⭐ earned • Completed 02/11/2026</p><p class="score">Your rating: 10 out of 10</p><p class="quote">“I loved this book!”</p></li>
+      </ul>
     </div>
   </div>
 </main>
