@@ -252,7 +252,7 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 @media(max-width:800px){.dash-grid{grid-template-columns:1fr 1.4fr}.board,.recent{grid-column:1/-1;grid-row:auto}}
 @media(max-width:480px){.dash-grid{grid-template-columns:minmax(0,1fr)}}
 
-#dashboard .next{margin-top:22px;text-align:center}
+#dashboard .next{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:22px}
 
 /* Sample teacher dashboard */
 .teach{padding-block:44px 56px;background:var(--purple);color:#fff;text-align:center}
@@ -300,6 +300,13 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .pupils .reviews .score{margin-top:8px;font-size:18px;font-weight:900;color:var(--star)}
 .pupils .reviews .quote{font-style:italic}
 @media(max-width:480px){.pupils details.reviews{margin-inline:8px}.pupils{grid-template-columns:repeat(2,minmax(0,1fr))}.pupils table{width:calc(100% - 12px);margin:0 6px;font-size:12px}.pupils td span{padding:3px 4px;font-size:11px}}
+
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:860px;margin:28px auto 0;padding:0;list-style:none}
+.stats li{display:flex;flex-direction:column;justify-content:center;padding:18px 10px;border-radius:18px;background:#ffd6e8;color:var(--ink);font-weight:700;font-size:15px}
+.stats li:nth-child(2){background:#ffdfc8}.stats li:nth-child(3){background:#fff1b8}.stats li:nth-child(4){background:#ccf5e3}.stats li:nth-child(5){background:#cfeaff}.stats li:nth-child(6){background:#e4d7ff}
+.stats strong{font-size:clamp(26px,4vw,36px);font-weight:900;line-height:1.15}
+.stats .title{font-size:clamp(18px,2.6vw,24px)}
+@media(max-width:480px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Supporters */
 #supporters{padding-block:40px;text-align:center;overflow:hidden}

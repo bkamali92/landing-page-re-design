@@ -27,6 +27,7 @@ npm run dev
 | `#dashboard` in `index.html` | Sample pupil dashboard with made-up data |
 | `#supporters` in `index.html` | Supporter logos (`src/logo-*.webp`) |
 | `teacher-dashboard.html` | Sample teacher dashboard with made-up figures |
+| `pupil-profile.html` | Sample profile for one made-up pupil, Sam |
 | `my-class.html` | Sample class list, survey results and reviews, all made up |
 | `demo.html`, `src/demo.js` | Demo and pilot enquiry page |
 | `privacy-first.html` | Letter from Benazir, with links to all the documents |
