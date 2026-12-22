@@ -1,6 +1,7 @@
 // All behaviour is local to the page: nothing is stored or sent.
 const quiz = document.getElementById('rp');
 const steps = [...quiz.querySelectorAll('.step')];
+const ORDER = ['like', 'place', 'who', 'often'];
 const picked = {};
 
 const show = (name) => {
@@ -16,11 +17,12 @@ quiz.addEventListener('click', (e) => {
   if (button.dataset.go) return show(button.dataset.go);
   const step = button.closest('.step').dataset.step;
   picked[step] = button;
-  if (step === 'like') return show('place');
-  for (const key of ['like', 'place']) {
+  if (step !== 'often') return show(ORDER[ORDER.indexOf(step) + 1]);
+  for (const key of ORDER) {
     document.getElementById(`rp-${key}`).replaceChildren(picked[key].querySelector('svg').cloneNode(true));
   }
+  const say = (key) => picked[key].dataset.say;
   document.getElementById('rp-say').textContent =
-    `You like ${picked.like.dataset.say}, and you love to read ${picked.place.dataset.say}.`;
+    `You like ${say('like')}, and you love to read ${say('place')} ${say('who')}. ${say('often')}`;
   show('done');
 });
