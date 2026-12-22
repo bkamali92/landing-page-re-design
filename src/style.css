@@ -89,10 +89,14 @@ img,svg{max-width:100%;display:block}
 #days path{fill:var(--indigo);stroke:#b9b2ea;stroke-width:1.5;stroke-linejoin:round}
 #days [aria-pressed=true] path{fill:var(--star);stroke:var(--star)}
 #days span{position:absolute;left:0;right:0;top:calc(100% + 5px);text-align:center}
-.measures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-top:28px;border-top:2px solid #ffffff2b}
+.measures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-top:28px;border-top:2px solid #ffffff2b}
 .measures h4{font-size:16px;font-weight:800;color:var(--teal)}
 .measures output{display:block;min-height:2.5em;margin-block:4px 8px;font-size:23px;font-weight:900;line-height:1.2}
 .measures p{font-size:15px;line-height:1.45;color:#dfdaf8}
+.measures .joy{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:6px 40px;align-items:center;padding:24px 28px;border-radius:22px;background:#fff;color:var(--ink)}
+.joy h4{font-size:clamp(24px,2.6vw,32px);font-weight:900;line-height:1.15;color:var(--ink)}
+.joy p{grid-column:1;font-size:17px;color:var(--soft)}
+.joy output{grid-column:2;grid-row:1/3;margin:0;min-height:0;padding:18px 22px;border-radius:18px;background:var(--star);font-size:22px}
 .week .note{margin-top:24px;color:#c9c3ee}
 
 .ticks{display:grid;gap:14px}
@@ -245,7 +249,6 @@ footer :focus-visible{outline-color:var(--star)}
   #menu.open{display:flex}
   #menu a:not(.btn){padding-block:14px;font-size:19px;border-bottom:1px solid #ffffff24}
   #menu .btn{margin-top:22px;min-height:54px}
-  .measures{grid-template-columns:repeat(2,minmax(0,1fr))}
   .measures output{min-height:0}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
   .steps li:nth-child(2)::after{display:none}
@@ -275,6 +278,8 @@ footer :focus-visible{outline-color:var(--star)}
   .actions .btn{flex:1 1 100%}
   .spots li{grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start}
   .measures{grid-template-columns:minmax(0,1fr);gap:20px}
+  .measures .joy{grid-template-columns:minmax(0,1fr);padding:20px;gap:10px}
+  .joy output{grid-column:1;grid-row:auto}
   .week{margin-inline:-8px;padding-inline:18px}
   #days span{font-size:14px}
   .tabs{display:flex}.tabs button{flex:1 1 auto;padding:8px 6px;font-size:15px}
