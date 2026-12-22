@@ -85,11 +85,32 @@
       <h1 tabindex="-1">You’re a reader!</h1>
       <div class="mine"><img class="nova" src="./src/mascot.webp" alt="Nova" width="700" height="700"><i id="rp-like"></i><i id="rp-place"></i><i id="rp-who"></i><i id="rp-often"></i></div>
       <p class="mine-say" id="rp-say"></p>
-      <p><button type="button" class="btn" data-go="like">Start again</button></p>
+      <p><button type="button" class="btn" data-go="build">Let’s build your character</button></p>
+    </section>
+    <section class="step" data-step="build" hidden>
+      <h1 tabindex="-1">Let’s build your character</h1>
+      <div class="builder">
+        <div>
+          <div class="avatar" role="img" aria-label="Your character"></div>
+          <button type="button" class="again" id="av-random">Surprise me</button>
+        </div>
+        <div>
+          <div class="av-tabs" id="av-tabs"></div>
+          <div class="av-options" id="av-options"></div>
+          <button type="button" class="btn" data-go="meet">I’m finished</button>
+        </div>
+      </div>
+      <p><button type="button" class="again" data-go="done">Go back</button></p>
+    </section>
+    <section class="step" data-step="meet" hidden>
+      <h1 tabindex="-1">Nova, meet our newest reader!</h1>
+      <div class="meet"><div class="avatar" role="img" aria-label="Your character"></div><img class="nova" src="./src/mascot.webp" alt="Nova" width="700" height="700"></div>
+      <p><button type="button" class="again" data-go="build">Change my character</button></p>
     </section>
   </div>
 </main>
 <!-- footer -->
 <script type="module" src="./src/reading.js"></script>
+<script type="module" src="./src/avatar.js"></script>
 </body>
 </html>

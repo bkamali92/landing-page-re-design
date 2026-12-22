@@ -15,6 +15,7 @@ quiz.addEventListener('click', (e) => {
   const button = e.target.closest('button');
   if (!button) return;
   if (button.dataset.go) return show(button.dataset.go);
+  if (!button.closest('.around')) return;
   const step = button.closest('.step').dataset.step;
   picked[step] = button;
   if (step !== 'often') return show(ORDER[ORDER.indexOf(step) + 1]);
