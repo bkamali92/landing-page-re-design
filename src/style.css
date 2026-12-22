@@ -220,6 +220,15 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .letter .sign{margin-top:22px}
 .letter .sign b{font-family:'Dancing Script',cursive;font-size:46px;font-weight:700;color:var(--magenta)}
 
+/* Supporters */
+#supporters{padding-block:40px;text-align:center}
+#supporters h2{font-size:clamp(28px,3vw,38px)}
+#supporters ul{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:22px;padding:0;list-style:none}
+#supporters li{display:grid;place-items:center;width:200px;height:100px;padding:12px}
+#supporters img{max-width:100%;max-height:76px}
+#supporters .empty{border:2px dashed var(--line);border-radius:16px;color:var(--soft);font-weight:700;font-size:15px}
+@media(max-width:560px){#supporters ul{gap:10px}#supporters li{width:calc(50% - 5px);height:84px}}
+
 /* Get started */
 #contact{padding-block:48px}
 #contact h2{font-size:clamp(30px,3.4vw,44px)}
