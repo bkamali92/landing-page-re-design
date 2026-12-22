@@ -228,7 +228,7 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .dash i{font-style:normal}
 .dash-top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:20px}
 .dash-hello{flex:1 1 240px;font-size:clamp(28px,3.6vw,42px);font-weight:900;line-height:1.1;color:#d9c4ff}
-.dash-say{max-width:220px;padding:14px 20px;border-radius:28px;background:#fff;color:var(--ink);font-size:15px;font-weight:700;text-align:center;line-height:1.3}
+.dash .dash-say{max-width:220px;padding:14px 20px;border-radius:28px;background:#fff;color:var(--ink);font-size:15px;font-weight:700;text-align:center;line-height:1.3}
 .dash-top img{width:88px;height:auto}
 .dash-grid{display:grid;grid-template-columns:1fr 1.4fr 1.8fr;gap:14px}
 .dash-card{min-width:0;padding:18px;border:1px solid #ffffff40;border-radius:18px}
