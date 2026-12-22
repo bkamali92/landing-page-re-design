@@ -274,16 +274,21 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .teach .box .open{margin-top:18px;font-weight:800;color:var(--magenta)}
 .teach .note a{display:inline-block;margin-top:14px;color:#fff;font-weight:700}
 .pupils{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;max-width:860px;margin:28px auto 0}
-.pupils details{border-radius:16px;background:#fff;color:var(--ink)}
+.pupils details{border-radius:16px;background:#ffd6e8;color:var(--ink)}
+.pupils>details:nth-child(6n+2){background:#ffdfc8}
+.pupils>details:nth-child(6n+3){background:#fff1b8}
+.pupils>details:nth-child(6n+4){background:#ccf5e3}
+.pupils>details:nth-child(6n+5){background:#cfeaff}
+.pupils>details:nth-child(6n){background:#e4d7ff}
 .pupils details[open]{grid-column:1/-1;padding-bottom:12px}
 .pupils summary{display:grid;place-items:center;min-height:58px;padding:10px;font-weight:800;font-size:17px;cursor:pointer;list-style:none;border-radius:16px}
 .pupils summary::-webkit-details-marker{display:none}
-.pupils summary:hover{background:var(--lilac)}
+.pupils summary:hover{box-shadow:inset 0 0 0 3px var(--indigo)}
 .pupils table{width:calc(100% - 24px);margin:0 12px;border-collapse:collapse;font-size:15px}
 .pupils caption{padding:6px 0 10px;font-size:14px;color:var(--soft)}
-.pupils th,.pupils td{padding:10px 4px;border-top:1px solid var(--line)}
+.pupils th,.pupils td{padding:10px 4px;border-top:1px solid #1c1b4d2b}
 .pupils th[scope=row]{text-align:left;font-weight:700}
-.pupils td span{display:inline-block;padding:4px 10px;border-radius:999px}
+.pupils td span{display:inline-block;padding:4px 10px;border-radius:999px;box-shadow:inset 0 0 0 1px #1c1b4d33}
 .pupils .a0{background:#ffe3f3}.pupils .a1{background:#ffedb8}.pupils .a2{background:#c9f7ea}
 .pupils details.reviews{margin:14px 12px 0;padding:0;background:none}
 .pupils .reviews summary{width:max-content;max-width:100%;min-height:46px;margin-inline:auto;padding:10px 24px;border-radius:14px;background:var(--indigo);color:#fff;font-size:16px}
