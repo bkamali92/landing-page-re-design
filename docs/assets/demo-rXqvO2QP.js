@@ -1,0 +1,1 @@
+/* empty css              */var e=e=>document.getElementById(e);new URLSearchParams(location.search).get(`interest`)===`pilot`&&(e(`i-pilot`).checked=!0),e(`enquiry`).addEventListener(`submit`,t=>{t.preventDefault(),e(`status`).textContent=`The form works, but nothing was sent. This is a design preview.`,e(`status`).classList.add(`done`)});

@@ -44,3 +44,7 @@ npm run dev
 - If analytics are added, update `cookies.html` and ask for consent.
 - Remove the `robots` noindex tag from every page.
 - The "Log in" link goes to `https://nova-books.com/login`; change it if that path moves.
+
+## GitHub Pages
+
+`docs/` is the built site that GitHub Pages serves. After changing the source, refresh it with `npm run build && rm -rf docs && cp -r dist docs && touch docs/.nojekyll`.
