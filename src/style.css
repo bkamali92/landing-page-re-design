@@ -241,7 +241,7 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
   .bubbles li:hover,.bubbles li:focus-within{animation-play-state:paused}
 }
 @media(max-width:420px){.doc ul.bubbles{gap:10px}.bubbles a{width:128px;height:128px;font-size:15px}}
-@media(min-width:1100px){
+@media(min-width:1200px){
   .doc.letter{position:relative;max-width:1180px}
   .letter>p,.letter>h1{max-width:660px;margin-inline:auto}
   .doc ul.bubbles{display:block;margin:0}
