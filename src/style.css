@@ -215,7 +215,7 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .doc .scroll{margin-top:14px;overflow-x:auto}
 .doc table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
 .doc th,.doc td{padding:10px 12px 10px 0;text-align:left;vertical-align:top;border-bottom:2px solid var(--line)}
-@media(max-width:400px){.doc table{font-size:13px}.doc th,.doc td{padding-right:8px;overflow-wrap:anywhere}}
+@media(max-width:400px){.doc table{font-size:13px}.doc th,.doc td{padding-right:8px}}
 .back{color:#fff;font-weight:700;padding-block:10px}
 .doc{max-width:780px;margin-inline:auto;padding:clamp(40px,6vw,80px) 20px}
 .doc h1{font-size:clamp(36px,5vw,56px)}
