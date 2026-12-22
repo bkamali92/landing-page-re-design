@@ -210,8 +210,9 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 #pricing .ticks a{color:inherit}
 #trust a{color:var(--ink);text-underline-offset:5px;text-decoration-color:var(--cyan);text-decoration-thickness:3px}
 #trust a:hover{color:var(--magenta)}
+#trust .centre{max-width:none}
 #trust p{margin-top:18px}
-#trust .btn{background:var(--indigo);color:#fff;text-decoration:none}
+#trust .btn{background:var(--indigo);color:#fff;text-decoration:none;box-shadow:0 5px 0 var(--night)}
 #trust .btn:hover{background:var(--purple);color:#fff}
 .letter{text-align:center}
 .letter strong{font-weight:900}
