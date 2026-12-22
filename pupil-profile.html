@@ -28,13 +28,14 @@
       <li>🏠 Home</li><li>📖 Books</li><li>★ Leaderboard</li><li>✪ Reviews</li><li>❓ My Quizzes</li>
     </ul>
     <div class="app-main">
-      <p class="who">Sam P. 👤</p>
+      <p class="who">Sam P. <span data-no-character>👤</span><span class="avatar tiny" data-character hidden aria-hidden="true"></span></p>
       <div class="hello">
+        <div class="avatar own" data-character hidden role="img" aria-label="Sam’s character"></div>
         <h1>Welcome Back, Sam</h1>
         <p class="say">10 minutes of reading?<br>Deal? 🤝</p>
         <img src="./src/mascot.webp" alt="" width="130" height="130">
       </div>
-      <p class="create"><a class="btn" href="./reading-profile.html">Create my reading profile</a></p>
+      <p class="create"><a class="btn" href="./reading-profile.html" data-no-character>Create my reading profile</a><a class="btn" href="./reading-profile.html?step=build" data-character hidden>Change my character</a></p>
       <p class="key">📖 = Total Books Read <span>⭐ = Total Points</span></p>
       <div class="cards">
         <div class="card streak"><i>🔥</i><strong>0 days</strong>Reading streak</div>
@@ -61,5 +62,6 @@
   </div>
 </main>
 <!-- footer -->
+<script type="module" src="./src/avatar.js"></script>
 </body>
 </html>

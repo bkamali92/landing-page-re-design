@@ -1,4 +1,5 @@
-// Character builder. Drawn in the page from the choices below: nothing is stored or sent.
+// Character builder, and the finished character on the pupil dashboard.
+// The choices stay in this browser tab (sessionStorage) and are gone when it closes. Nothing is sent.
 const INK = '#1c1b2b';
 
 const CHOICES = {
@@ -137,34 +138,62 @@ const thumb = (key, value) => {
   return `<svg viewBox="0 -4 200 224" aria-hidden="true" ${LINES}>${person({ ...you, [key]: value })}</svg>`;
 };
 
-const tabs = document.getElementById('av-tabs');
-const options = document.getElementById('av-options');
-let open = 'skin';
+/* Remember the finished character for this tab only */
+const KEY = 'nova-character';
+let finished = false;
+try {
+  const kept = JSON.parse(sessionStorage.getItem(KEY));
+  if (kept && Object.keys(CHOICES).every((k) => CHOICES[k].options.some(([value]) => value === kept[k]))) {
+    for (const k of Object.keys(CHOICES)) you[k] = kept[k];
+    finished = true;
+  }
+} catch { /* storage is unavailable: the character still works on this page */ }
 
-const make = (label, pressed, html, onClick) => {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.setAttribute('aria-pressed', pressed);
-  button.innerHTML = html;
-  if (label) button.setAttribute('aria-label', label);
-  button.addEventListener('click', onClick);
-  return button;
+const showOnDashboard = () => {
+  if (!finished) return;
+  document.querySelectorAll('[data-character]').forEach((el) => { el.hidden = false; });
+  document.querySelectorAll('[data-no-character]').forEach((el) => { el.hidden = true; });
+  document.querySelectorAll('.avatar[data-character]').forEach((el) => { el.innerHTML = scene(you); });
 };
+showOnDashboard();
 
-const render = () => {
-  document.querySelectorAll('.avatar').forEach((el) => { el.innerHTML = scene(you); });
-  tabs.replaceChildren(...Object.entries(CHOICES).map(([key, { tab }]) =>
-    make('', key === open, tab, () => { open = key; render(); tabs.querySelector('[aria-pressed=true]').focus(); })));
-  const { swatch, options: list } = CHOICES[open];
-  options.className = `av-options${swatch ? ' swatches' : ''}`;
-  options.replaceChildren(...list.map(([value, label], i) =>
-    make(swatch ? label : '', you[open] === value,
-      swatch ? `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="${value}"/></svg>` : `${thumb(open, value)}${label}`,
-      () => { you[open] = value; render(); options.children[i].focus(); })));
-};
+const builder = document.getElementById('av-options');
+if (builder) startBuilder(document.getElementById('av-tabs'), builder);
 
-document.getElementById('av-random').addEventListener('click', () => {
-  for (const [key, { options: list }] of Object.entries(CHOICES)) you[key] = list[Math.floor(Math.random() * list.length)][0];
+function startBuilder(tabs, options) {
+  let open = 'skin';
+
+  const make = (label, pressed, html, onClick) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-pressed', pressed);
+    button.innerHTML = html;
+    if (label) button.setAttribute('aria-label', label);
+    button.addEventListener('click', onClick);
+    return button;
+  };
+
+  const render = () => {
+    document.querySelectorAll('.step .avatar').forEach((el) => { el.innerHTML = scene(you); });
+    tabs.replaceChildren(...Object.entries(CHOICES).map(([key, { tab }]) =>
+      make('', key === open, tab, () => { open = key; render(); tabs.querySelector('[aria-pressed=true]').focus(); })));
+    const { swatch, options: list } = CHOICES[open];
+    options.className = `av-options${swatch ? ' swatches' : ''}`;
+    options.replaceChildren(...list.map(([value, label], i) =>
+      make(swatch ? label : '', you[open] === value,
+        swatch ? `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="${value}"/></svg>` : `${thumb(open, value)}${label}`,
+        () => { you[open] = value; render(); options.children[i].focus(); })));
+  };
+
+  document.getElementById('av-random').addEventListener('click', () => {
+    for (const [key, { options: list }] of Object.entries(CHOICES)) you[key] = list[Math.floor(Math.random() * list.length)][0];
+    render();
+  });
   render();
-});
-render();
+
+  document.querySelector('[data-go="meet"]').addEventListener('click', () => {
+    finished = true;
+    try { sessionStorage.setItem(KEY, JSON.stringify(you)); } catch { /* see above */ }
+    showOnDashboard();
+  });
+}

@@ -313,6 +313,11 @@ form .fine.done{padding:12px;border-radius:12px;background:#d4f9f1;color:var(--i
 .app .who{text-align:right;font-weight:700}
 .hello{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:12px 0 20px}
 .hello h1{flex:1 1 300px;font-size:clamp(34px,4.4vw,56px);font-weight:900;line-height:1.1;color:#d9c4ff}
+[data-character][hidden],[data-no-character][hidden]{display:none!important}
+.hello .own{width:180px;flex:none}
+.hello:has(.own:not([hidden])) h1{flex-basis:220px}
+.app .who{display:flex;justify-content:flex-end;align-items:center;gap:8px}
+.tiny{width:46px;border-width:3px}
 .app .say{padding:22px 30px;border-radius:50%;background:#fff;color:var(--ink);text-align:center;font-weight:700;font-size:15px}
 .hello img{width:120px;height:auto}
 .app .create{margin-bottom:18px}

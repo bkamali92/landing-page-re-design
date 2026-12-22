@@ -27,3 +27,9 @@ quiz.addEventListener('click', (e) => {
     `You like ${say('like')}, and you love to read ${say('place')} ${say('who')}. ${say('often')}`;
   show('done');
 });
+
+/* "Change my character" on the dashboard opens the builder directly */
+if (new URLSearchParams(location.search).get('step') === 'build') {
+  quiz.querySelector('[data-step="build"] [data-go="done"]').dataset.go = 'like'; // no quiz answers to go back to
+  show('build');
+}
