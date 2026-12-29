@@ -1,6 +1,6 @@
 // Pricing page. Nothing is stored or sent from here.
 const $ = (id) => document.getElementById(id);
-const PRICE_PER_PUPIL = 5; // also in src/main.js
+const PRICE_PER_PUPIL = 8; // also in src/main.js
 
 /* Paste the payment provider's hosted checkout address here (for example a Stripe Payment Link).
    Card details are then entered on the provider's page, never on this site.

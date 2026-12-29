@@ -104,7 +104,7 @@ tabs.forEach((tab, i) => {
 selectTab(tabs[0]);
 
 /* Price estimate */
-const PRICE_PER_PUPIL = 5;
+const PRICE_PER_PUPIL = 8;
 const pupils = $('pupils');
 const drawPrice = () => {
   $('pupil-count').textContent = pupils.value;
