@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing | Nova Books</title>
+<meta name="description" content="Nova Books pricing for primary schools and trusts: £5 per pupil, per year.">
+<meta name="theme-color" content="#25215f">
+<!-- Preview only: remove this line when the page goes live. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="./src/favicon.png">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="./index.html"><img src="./src/mascot.webp" alt="" width="52" height="52">Nova Books</a>
+    <a class="back" href="./index.html#pricing">Back to home</a>
+  </div>
+</header>
+<main id="main" class="buy">
+<section class="band night contact">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Bring Nova Books to your school</h1>
+    <p class="lead">One simple price for every pupil. Try it first, or buy a year for your school today.</p>
+    <div class="plans">
+      <article class="plan">
+        <h2>Free trial</h2>
+        <p class="cost"><strong>£0</strong> for 30 days</p>
+        <ul class="ticks">
+          <li>Try Nova Books with your pupils</li>
+          <li>Streaks, badges and leaderboards</li>
+          <li>Teacher dashboards included</li>
+          <li>No card required</li>
+        </ul>
+        <a class="btn wide" href="./demo.html?interest=pilot" data-interest="pilot">Start a free trial</a>
+      </article>
+      <article class="plan main">
+        <h2>Schools</h2>
+        <p class="cost"><strong>£5</strong> per pupil, per year</p>
+        <ul class="ticks">
+          <li>Track books read across classes and year groups</li>
+          <li>Streaks, badges and leaderboards</li>
+          <li>Teacher dashboards and analytics</li>
+        </ul>
+        <form id="order" method="dialog">
+          <label for="seats">How many pupils?</label>
+          <input id="seats" type="number" inputmode="numeric" min="1" max="5000" step="1" value="180" required>
+          <p class="sum">Total for one year <output id="sum" for="seats">£900</output></p>
+          <button class="btn pink wide" type="submit">Buy now</button>
+          <p class="fine" id="order-status" role="status" hidden>Online payment isn’t switched on yet, so you haven’t been charged. To order now, <a id="order-email" href="mailto:founder@nova-books.com">email founder@nova-books.com</a>.</p>
+        </form>
+      </article>
+      <article class="plan">
+        <h2>Trusts</h2>
+        <p class="cost"><strong>Let’s talk</strong> about your schools</p>
+        <ul class="ticks">
+          <li>For trusts with more than one school</li>
+          <li>Everything in the Schools plan</li>
+          <li>A price based on your total pupils</li>
+        </ul>
+        <a class="btn wide" href="./demo.html" data-interest="demo">Talk to us</a>
+      </article>
+    </div>
+    <p class="help">Need an invoice, or have a question before you buy? Email <a href="mailto:founder@nova-books.com">founder@nova-books.com</a>. See our <a href="./terms.html">terms and conditions</a>.</p>
+  </div>
+</section>
+</main>
+<!-- footer -->
+<script type="module" src="./src/buy.js"></script>
+</body>
+</html>

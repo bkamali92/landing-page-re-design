@@ -30,6 +30,7 @@ npm run dev
 | `pupil-profile.html` | Sample profile for one made-up pupil, Sam |
 | `reading-profile.html`, `src/reading.js`, `src/avatar.js` | "Create my reading profile" picture quiz and character builder; the character shows on `pupil-profile.html` until the tab closes |
 | `my-class.html` | Sample class list, survey results and reviews, all made up |
+| `buy.html`, `src/buy.js` | Pricing and buying. Set `PAYMENT_LINK` in `src/buy.js` to switch on card payment |
 | `demo.html`, `src/demo.js` | Demo and pilot enquiry page |
 | `privacy-first.html` | Letter from Benazir, with links to all the documents |
 | `src/footer.html` | Footer shared by every page, including company details |

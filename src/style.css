@@ -185,6 +185,31 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bor
 .price .total{margin-block:4px 24px;font-size:19px}
 .total output{font-size:28px;font-weight:900;color:var(--star)}
 .price .fine{margin-top:20px;text-align:center;color:#dfdaf8}
+.price .pilot{display:block;margin-top:18px;padding-block:8px;text-align:center;color:#fff;font-weight:800}
+
+/* Pricing page */
+.buy .contact .wrap{position:relative}
+.buy h1,.buy .lead{text-align:center}
+.buy .lead{margin-top:18px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:48px}
+.plan{display:flex;flex-direction:column;padding:clamp(24px,2.6vw,38px);border-radius:32px;background:#cfeaff;color:var(--ink)}
+.plan.main{background:#ffd9ef}
+.plan:last-child{background:#e4d7ff}
+.plan h2{font-size:32px}
+.cost{margin-top:12px;font-weight:700}
+.cost strong{display:block;font-size:52px;font-weight:1000;line-height:1.1;letter-spacing:-.03em}
+.plan .ticks{margin-block:26px 30px}
+.plan>.btn,.plan form{margin-top:auto}
+.plan form{padding:0;border-radius:0;background:none}
+.plan form>label{margin-top:0}
+.plan input{width:100%;min-height:54px;padding:10px 16px;border:2px solid #b04a8c;border-radius:14px;background:#fff5fb;color:var(--ink);font:800 20px/1.2 Nunito,ui-rounded,system-ui,sans-serif}
+.sum{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;margin-top:16px;font-weight:700}
+.sum output{font-size:32px;font-weight:900}
+.plan form .btn{margin-top:14px}
+.plan .fine a{color:inherit;font-weight:800;overflow-wrap:anywhere}
+.buy .help{margin-top:36px;text-align:center}
+.buy .help a{color:#fff;font-weight:800}
+@media(max-width:960px){.plans{grid-template-columns:minmax(0,520px);justify-content:center}.plan.main{order:-1}}
 
 /* Contact */
 .contact{overflow:hidden;background:linear-gradient(var(--night),var(--purple))}
