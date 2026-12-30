@@ -30,6 +30,7 @@ npm run dev
 | `pupil-profile.html` | Sample profile for one made-up pupil, Sam |
 | `reading-profile.html`, `src/reading.js`, `src/avatar.js` | "Create my reading profile" picture quiz and character builder; the character shows on `pupil-profile.html` until the tab closes |
 | `my-class.html` | Sample class list, survey results and reviews, all made up |
+| `login.html` | "Log in" choice: sample teacher dashboard, sample pupil dashboard, or the real platform login |
 | `buy.html`, `src/buy.js` | Pricing and buying. Set `PAYMENT_LINK` in `src/buy.js` to switch on card payment |
 | `demo.html`, `src/demo.js` | Demo and pilot enquiry page |
 | `privacy-first.html` | Letter from Benazir, with links to all the documents |
@@ -44,7 +45,7 @@ npm run dev
 - Confirm the company details and contact email in `src/footer.html`.
 - If analytics are added, update `cookies.html` and ask for consent.
 - Remove the `robots` noindex tag from every page.
-- The "Log in" link goes to `https://nova-books.com/login`; change it if that path moves.
+- "Log in" opens `login.html`, which links to the real login at `https://nova-books.com/login`; change it there if that path moves.
 
 ## GitHub Pages
 
